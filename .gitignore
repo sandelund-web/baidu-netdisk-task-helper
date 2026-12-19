@@ -1,0 +1,17 @@
+# 运行产物
+logs/
+run.lock
+shots*/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# 本地调试脚本与临时文件
+patch*.py
+dbg_*.py
+test_*.py
+probe_*.py
+*_out*.txt
+*.png
